@@ -1,6 +1,0 @@
-#include<iostream>
-
-int main(){
-  std::cout<<"apurva"<<endl;
-  return 0;
-} 
